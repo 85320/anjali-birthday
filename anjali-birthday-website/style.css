@@ -1,0 +1,279 @@
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--ink:#59434e;--muted:#8c737e;--pink:#e9aebe;--rose:#f7dce3;--cream:#fffaf4;--lilac:#eee8f6;--yellow:#f8edce}
+html{scroll-behavior:smooth;scroll-padding-top:24px}
+body{font-family:"DM Sans",sans-serif;color:var(--ink);background:var(--cream);overflow-x:hidden}
+button{font:inherit}
+.ambient{position:fixed;border-radius:50%;filter:blur(75px);opacity:.28;pointer-events:none;z-index:-1}
+.ambient-one{width:260px;height:260px;background:#f4cbd8;top:12%;left:-130px}
+.ambient-two{width:300px;height:300px;background:#ded2f0;right:-160px;top:55%}
+.topbar{height:68px;padding:0 7vw;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #eadde0;background:#fffaf4cc;backdrop-filter:blur(12px);position:absolute;top:0;width:100%;z-index:5}
+.brand{font-family:"Playfair Display",serif;font-size:18px;color:var(--ink);text-decoration:none}
+.brand span,footer span{color:#d78fa5}
+.topbar-note,.eyebrow,.section-kicker{font-size:10px;letter-spacing:2.4px;color:#a18490;font-weight:700}
+section{text-align:center;padding:105px 22px;position:relative}
+.welcome-section{min-height:100vh;display:grid;place-items:center;padding-top:120px;background:radial-gradient(ellipse at 50% 45%,#fff 0%,#fff8f5 48%,#f9e9ef 100%);overflow:hidden}
+.welcome-content{max-width:650px;position:relative;z-index:1}
+.welcome-content h1{font:600 clamp(76px,13vw,150px)/1 "Playfair Display",serif;letter-spacing:-5px;margin:17px 0;color:#654c59}
+.pink-dot{color:#d88fa6}
+.welcome-copy{font-size:clamp(15px,2vw,18px);line-height:1.8;color:var(--muted);max-width:430px;margin:0 auto}
+.primary-btn{border:0;border-radius:40px;background:#d994a9;color:white;padding:15px 25px;margin-top:30px;cursor:pointer;box-shadow:0 9px 22px #d994a944;transition:transform .25s,box-shadow .25s}
+.primary-btn:hover{transform:translateY(-3px);box-shadow:0 13px 25px #d994a955}
+.primary-btn span{margin-left:12px}
+.tiny-note{font-size:11px;color:#aa929b;margin-top:17px;letter-spacing:.5px}
+.welcome-deco{position:absolute;color:#dfa5b6;opacity:.7}
+.deco-left{font-size:85px;left:12%;top:25%;transform:rotate(-18deg)}
+.deco-right{font-size:100px;right:13%;bottom:22%;transform:rotate(15deg)}
+.scroll-cue{position:absolute;bottom:25px;font-size:9px;letter-spacing:2px;color:#aa929b}
+.scroll-cue span{display:block;font-size:18px;margin-top:6px}
+.section-kicker{margin-bottom:20px}
+h2{font:500 clamp(34px,5vw,55px)/1.2 "Playfair Display",serif;color:#654c59}
+h2 em{font-weight:500;color:#d18da3}
+.section-subtitle{color:var(--muted);font-size:14px;line-height:1.8;margin:15px auto 0;max-width:480px}
+.intro-section{background:#fffdf9}
+.birthday-card{width:min(340px,90vw);height:235px;margin:48px auto 15px;display:block;position:relative;border:1px solid #f0d5dc;border-radius:5px;background:linear-gradient(135deg,#f9e1e7,#f5d5df);color:#684d59;box-shadow:0 18px 38px #b88d9b2b;cursor:pointer;perspective:1000px;transition:transform .45s,box-shadow .45s;overflow:hidden}
+.birthday-card:hover{transform:translateY(-5px) rotate(-1deg)}
+.card-stamp{position:absolute;top:17px;left:18px;font-size:8px;letter-spacing:2px}
+.card-flower{position:absolute;right:20px;top:13px;font-size:27px;color:#bf8197}
+.card-front-title{position:absolute;left:30px;top:67px;text-align:left;font:600 42px/.98 "Playfair Display",serif}
+.card-front-title em{color:#bd7890}
+.card-front-name{position:absolute;bottom:20px;left:30px;font-size:9px;letter-spacing:3px}
+.card-inside{position:absolute;inset:0;background:#fffaf3;display:flex;flex-direction:column;justify-content:center;align-items:center;padding:28px;opacity:0;transform:rotateY(90deg);transition:all .55s}
+.birthday-card.open .card-inside{opacity:1;transform:rotateY(0)}
+.card-inside strong{font:600 24px "Playfair Display",serif;margin:10px 0}
+.card-inside small{font-size:12px;line-height:1.7;max-width:230px;color:var(--muted)}
+.inside-sparkle,.inside-heart{color:#d58ea4;font-size:24px}
+.hint{font-size:11px;letter-spacing:.4px;color:#a48b95;margin-top:15px}
+.gallery-section{background:#fff0f3}
+.gallery-grid{max-width:920px;margin:48px auto 0;display:grid;grid-template-columns:repeat(6,1fr);gap:22px;align-items:start}
+.photo-card{grid-column:span 2;background:#fff;padding:10px 10px 15px;box-shadow:0 9px 24px #9d718022;transform:rotate(-2deg);transition:transform .3s}
+.photo-card:nth-child(2){transform:rotate(2deg);grid-column:span 2}
+.photo-card:nth-child(3){transform:rotate(-1deg);grid-column:span 2}
+.photo-card:nth-child(4){transform:rotate(2deg);grid-column:2/span 2}
+.photo-card:nth-child(5){transform:rotate(-2deg);grid-column:4/span 2}
+.photo-card:hover{transform:translateY(-6px) rotate(0)}
+.photo-card img{width:100%;height:230px;object-fit:cover;display:block;background:linear-gradient(135deg,#f4dce3,#e9e0f3)}
+.photo-card figcaption{font:15px "Playfair Display",serif;padding-top:12px;color:#795f6b}
+.photo-card figcaption span{color:#d58ea4;margin-left:5px}
+.gallery-footnote{font-size:12px;color:#a48b95;margin-top:30px}
+.notes-section{background:#f7f2fa}
+.notes-grid{max-width:850px;margin:45px auto 0;display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.note{min-height:185px;padding:23px 22px;text-align:left;display:flex;flex-direction:column;justify-content:space-between;box-shadow:0 9px 22px #917a9914;transform:rotate(-1deg)}
+.note:nth-child(2){transform:rotate(1.2deg)}
+.note-pink{background:#f8e0e6}.note-yellow{background:#fbf0d4}.note-lilac{background:#e9e0f3}
+.note>span{font-size:10px;letter-spacing:2px;opacity:.55}
+.note p{font:21px/1.4 "Playfair Display",serif;margin:15px 0}
+.note b{font-size:20px;font-weight:400;text-align:right}
+.letter-section{background:#fffaf4;overflow:hidden}
+.envelope{width:min(680px,94vw);height:330px;margin:55px auto 0;display:block;position:relative;border:0;background:#e9b9c7;border-radius:7px;box-shadow:0 18px 38px #9d71802b;cursor:pointer;perspective:1200px;transition:height .5s}
+.envelope-back{position:absolute;inset:0;background:#e7b2c1;border-radius:7px}
+.envelope-letter{position:absolute;left:7%;width:86%;height:88%;bottom:5%;z-index:2;display:block;transition:transform .8s cubic-bezier(.2,.8,.2,1),height .5s;transform:translateY(0);overflow:hidden;border-radius:4px 4px 0 0}
+.letter-paper{background:#fffefa;min-height:100%;height:auto;padding:34px clamp(18px,5vw,48px);text-align:left;box-shadow:0 2px 10px #785c6710;display:flex;flex-direction:column;gap:20px}
+.letter-topline{font-size:9px;letter-spacing:2px;color:#b18a97;border-bottom:1px solid #f0e1e2;padding-bottom:13px;display:flex;justify-content:space-between}
+.letter-topline span,.letter-signoff span{color:#d58ea4;font-size:17px}
+.letter-body{white-space:pre-wrap;overflow-wrap:anywhere;font:15px/1.95 "DM Sans",sans-serif;color:#69545e}
+.letter-signoff{font:italic 14px "Playfair Display",serif;color:#a17d8a;text-align:right;padding-top:10px}
+.envelope-flap{position:absolute;z-index:4;top:0;left:0;width:0;height:0;border-left: min(340px,47vw) solid transparent;border-right:min(340px,47vw) solid transparent;border-top:180px solid #f1cbd4;transform-origin:top;transition:transform .65s;filter:drop-shadow(0 3px 2px #a46f7d22)}
+.envelope-front{position:absolute;inset:0;z-index:3;background:linear-gradient(145deg,transparent 49.5%,#dfa7b7 50%) left bottom/50% 100% no-repeat,linear-gradient(215deg,transparent 49.5%,#e4afbd 50%) right bottom/50% 100% no-repeat;pointer-events:none}
+.envelope-seal{position:absolute;z-index:5;left:50%;top:48%;transform:translate(-50%,-50%);width:42px;height:42px;display:grid;place-items:center;border-radius:50%;background:#fff3f4;color:#cb849b;font-size:24px;box-shadow:0 3px 10px #9d718044;transition:opacity .3s}
+.envelope.open{height: min(1000px,82vh);min-height:650px;cursor:default}
+.envelope.open .envelope-letter{height:calc(100% - 30px);bottom:15px;overflow-y:auto;transform:translateY(0);z-index:6}
+.envelope.open .letter-paper{min-height:100%;padding-bottom:40px}
+.envelope.open .envelope-flap{transform:rotateX(180deg);z-index:1}
+.envelope.open .envelope-seal{opacity:0;pointer-events:none}
+.letter-scroll-note{font-size:10px;color:#ad929d;margin-top:9px}
+.final-section{background:linear-gradient(135deg,#f8e5ea,#eee8f6);padding:105px 20px}
+.final-sparkle{font-size:23px;color:#d394a8;margin-bottom:22px}
+.final-section>p:not(.final-sign){max-width:460px;margin:18px auto 0;line-height:1.8;color:var(--muted);font-size:14px}
+.celebration-btn{margin-top:28px}
+.final-sign{font:italic 20px "Playfair Display",serif;color:#a87589;margin-top:38px}
+footer{text-align:center;padding:24px;font-size:10px;letter-spacing:1px;color:#a58c96;background:#fffaf4}
+#confettiLayer{position:fixed;inset:0;overflow:hidden;pointer-events:none;z-index:20}
+.confetti{position:absolute;top:-30px;font-size:20px;animation:fall 4s linear forwards}
+@keyframes fall{0%{transform:translateY(-5vh) rotate(0);opacity:0}10%{opacity:1}100%{transform:translateY(110vh) rotate(620deg);opacity:0}}
+.reveal{animation:rise 1s ease both}
+@keyframes rise{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:translateY(0)}}
+@media(max-width:650px){
+ .topbar{height:58px;padding:0 20px}.topbar-note{font-size:8px}
+ section{padding:78px 17px}.welcome-section{min-height:94vh}
+ .deco-left{left:4%;top:20%;font-size:55px}.deco-right{right:5%;bottom:17%;font-size:65px}
+ .welcome-content h1{letter-spacing:-3px}
+ .gallery-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+ .photo-card,.photo-card:nth-child(2),.photo-card:nth-child(3),.photo-card:nth-child(4),.photo-card:nth-child(5){grid-column:auto;transform:none}
+ .photo-card img{height:190px}.photo-card figcaption{font-size:13px}
+ .notes-grid{grid-template-columns:1fr;max-width:360px;gap:14px}
+ .note{min-height:135px}.note p{font-size:20px}
+ .envelope{height:280px;margin-top:42px}
+ .envelope-flap{border-left-width:47vw;border-right-width:47vw;border-top-width:145px}
+ .envelope.open{height: min(900px,78vh);min-height:620px}
+ .letter-body{font-size:13px;line-height:1.85}
+ .letter-paper{padding:25px 18px}
+}
+
+/* BIGGER PHOTO GALLERY FIX */
+
+.gallery-grid {
+  max-width: 1050px;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 30px;
+  align-items: stretch;
+}
+
+.photo-card,
+.photo-card:nth-child(n) {
+  grid-column: auto;
+  transform: none;
+  padding: 14px 14px 20px;
+  background: #fff;
+  border-radius: 5px;
+}
+
+.photo-card img {
+  width: 100%;
+  height: 380px;
+  object-fit: contain;
+  background: #f8f2f2;
+}
+
+.photo-card figcaption {
+  font-size: 17px;
+  padding-top: 15px;
+}
+
+@media (max-width: 600px) {
+  .gallery-grid {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+
+  .photo-card img {
+    height: 340px;
+  }
+}
+
+/* FULL PAGE CELEBRATION */
+
+#confettiLayer {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  overflow: hidden;
+  z-index: 9999;
+}
+
+.confetti {
+  position: fixed;
+  top: -40px;
+  pointer-events: none;
+  animation-name: confettiFall;
+  animation-timing-function: linear;
+  animation-fill-mode: forwards;
+}
+
+@keyframes confettiFall {
+  0% {
+    transform: translateY(-10vh) rotate(0deg);
+    opacity: 1;
+  }
+
+  100% {
+    transform: translateY(115vh) rotate(720deg);
+    opacity: 0;
+  }
+}
+/* FULL SCREEN VIDEO CELEBRATION */
+
+.video-celebration {
+    position: fixed;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    background: #000;
+    z-index: 9998;
+
+    display: none;
+    align-items: center;
+    justify-content: center;
+
+    overflow: hidden;
+}
+
+.video-celebration.active {
+    display: flex;
+}
+
+#birthdayVideo {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    background: #000;
+}
+
+.video-message {
+    position: absolute;
+    bottom: 35px;
+    left: 0;
+    width: 100%;
+    z-index: 2;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 7px;
+
+    text-align: center;
+    pointer-events: none;
+
+    animation: birthdayReveal 1.5s ease both;
+}
+
+.video-message .eyebrow {
+    color: #f5c7d9;
+    font-size: 11px;
+    letter-spacing: 5px;
+    text-transform: uppercase;
+}
+
+.video-message .main-title {
+    color: #fff0f5;
+    font-family: Georgia, serif;
+    font-size: clamp(35px, 7vw, 65px);
+    font-style: italic;
+    text-shadow: 0 3px 25px rgba(255, 180, 215, .7);
+}
+
+.video-message .name-title {
+    color: #f6c5d8;
+    font-size: clamp(32px, 6vw, 55px);
+    font-weight: 800;
+    letter-spacing: 2px;
+    text-shadow: 0 3px 20px rgba(255, 150, 200, .6);
+}
+
+.video-message .subtitle {
+    color: #ffe5ef;
+    font-size: 13px;
+    letter-spacing: 1px;
+}
+
+@keyframes birthdayReveal {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@media (max-width: 600px) {
+    #birthdayVideo {
+        object-fit: contain;
+    }
+
+    .video-message {
+        bottom: 25px;
+    }
+}
